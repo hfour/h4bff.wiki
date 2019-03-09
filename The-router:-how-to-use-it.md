@@ -18,3 +18,7 @@ function myPlugin(app: AppContainer) {
 
 myPlugin(app);
 ```
+
+### Handling 404
+
+TBD.
